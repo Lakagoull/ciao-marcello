@@ -145,7 +145,7 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 }
 @media (max-width: 640px) {
   .hide-sm { display: none; }
-  .top { padding: 16px 5vw; }
+  .top { padding: 16px 5vw; justify-content: flex-end; }
   .top-adr, .top-nav a:not(.btn) { display: none; }
   .hero { padding-bottom: 30vh; }
   .neon { width: 88vw; }
