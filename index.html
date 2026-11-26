@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ciao Marcello — Pizza napolitaine, rue du Lacydon</title>
+<meta name="description" content="Ciao Marcello, pizzeria napolitaine au 4 rue du Lacydon, Marseille. Maquette de démonstration.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ciao Marcello — Pizza napolitaine">
+<meta property="og:description" content="Maquette de site pour Ciao Marcello, pizzeria napolitaine rue du Lacydon, Marseille.">
+<meta property="og:image" content="https://lakagoull.github.io/ciao-marcello/img/apercu.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://lakagoull.github.io/ciao-marcello/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600&family=Courier+Prime:wght@400;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="demo">Maquette de démonstration<span class="hide-sm"> · site non officiel, proposé à Ciao Marcello</span></div>
+
+<header class="top">
+  <a class="top-adr" href="#infos">4 rue du Lacydon · Marseille</a>
+  <nav class="top-nav" aria-label="Principal">
+    <a href="#carte">La carte</a>
+    <a href="#mur">La pizzeria</a>
+    <a href="#infos">Infos</a>
+    <a class="btn btn-neon btn-sm" href="https://www.pizzeriaciaomarcello.fr/online-ordering" target="_blank" rel="noopener">Commander</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO: the neon switches on -->
+  <section class="hero">
+    <div class="wall" aria-hidden="true"></div>
+    <div class="hero-in">
+      <h1 class="neon-wrap"><img class="neon" src="img/logo-blanc.png" alt="Ciao Marcello, pizzeria napolitaine" width="880" height="303"></h1>
+      <div class="hero-cta">
+        <a class="btn btn-neon" href="https://www.pizzeriaciaomarcello.fr/online-ordering" target="_blank" rel="noopener">Commander en ligne</a>
+        <a class="btn btn-line" href="#carte">Voir la carte</a>
+      </div>
+    </div>
+    <img class="disc hero-disc" src="img/item-margherita.png" alt="" width="900" height="900">
+  </section>
+
+  <!-- STATEMENT -->
+  <section class="intro">
+    <p class="big reveal">Ici, la pâte gonfle, la <em>San Marzano</em> fait chanter la tomate, et le néon reste allumé <em>jusqu’à tard</em>.</p>
+    <ul class="facts">
+      <li class="reveal"><b>San Marzano</b><span>des tomates Pomodoro sur toutes les bases rouges</span></li>
+      <li class="reveal"><b>Collioure</b><span>des anchois qui viennent de là-bas, pas d’ailleurs</span></li>
+      <li class="reveal"><b>Fritta</b><span>la pizza frite napolitaine, rare à Marseille</span></li>
+    </ul>
+  </section>
+
+  <!-- MENU: spinning records -->
+  <section class="carte" id="carte">
+    <div class="carte-head">
+      <h2 class="neon-title reveal">La carte</h2>
+      <p class="hint">Faites défiler, survolez, ça tourne.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Catégories de la carte"></div>
+    <div class="shelf-wrap">
+      <button class="nav-arrow prev" type="button" aria-label="Pizzas précédentes">‹</button>
+      <div class="shelf" id="shelf" role="tabpanel" tabindex="0"></div>
+      <button class="nav-arrow next" type="button" aria-label="Pizzas suivantes">›</button>
+    </div>
+  </section>
+
+  <!-- SIGNATURE -->
+  <section class="signature">
+    <div class="sig-disc"><img class="disc" id="sigDisc" src="img/item-marcello.png" alt="La pizza Marcello" width="900" height="900" loading="lazy"></div>
+    <div class="sig-text">
+      <p class="label reveal">La signature de la maison</p>
+      <h2 class="reveal">La Marcello</h2>
+      <ul class="sig-ing">
+        <li class="reveal">Tomates Pomodoro San Marzano</li>
+        <li class="reveal">Fior di ricotta au citron confit</li>
+        <li class="reveal">Thon fumé</li>
+        <li class="reveal">Câpres, sauge, huile d’olive</li>
+      </ul>
+      <p class="sig-price reveal">18 €</p>
+      <a class="btn btn-neon reveal" href="https://www.pizzeriaciaomarcello.fr/online-ordering" target="_blank" rel="noopener">La commander</a>
+    </div>
+  </section>
+
+  <!-- POLAROID WALL -->
+  <section class="mur" id="mur">
+    <h2 class="neon-title green reveal">Sous le néon</h2>
+    <p class="mur-sub reveal">Papier peint aux toucans, carrelage vert, four napolitain et machine à café chromée.</p>
+    <div class="polas">
+      <figure class="pola" style="--r:-6deg"><img src="img/pola-neon.jpg" alt="Le néon rose Ciao Marcello sur le papier peint aux oiseaux" loading="lazy"><figcaption>le néon ♥</figcaption></figure>
+      <figure class="pola" style="--r:4deg"><img src="img/pola-four.jpg" alt="Le four à pizza et sa pelle" loading="lazy"><figcaption>il forno</figcaption></figure>
+      <figure class="pola" style="--r:-3deg"><img src="img/pola-pizza.jpg" alt="Une pizza au jambon cru et basilic" loading="lazy"><figcaption>sortie du four</figcaption></figure>
+      <figure class="pola" style="--r:7deg"><img src="img/pola-caffe.jpg" alt="La machine à café chromée" loading="lazy"><figcaption>il caffè</figcaption></figure>
+      <figure class="pola" style="--r:-8deg"><img src="img/pola-veggie.jpg" alt="Une pizza aux légumes et à la ricotta" loading="lazy"><figcaption>la veggie</figcaption></figure>
+      <figure class="pola" style="--r:3deg"><img src="img/pola-birra.jpg" alt="La tireuse à bière dorée" loading="lazy"><figcaption>la birra</figcaption></figure>
+      <figure class="pola" style="--r:-4deg"><img src="img/pola-terrasse.jpg" alt="La terrasse devant la pizzeria" loading="lazy"><figcaption>la terrasse</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- INFOS -->
+  <section class="infos" id="infos">
+    <div class="box reveal">
+      <h3>Adresse</h3>
+      <p>4 rue du Lacydon<br>13002 Marseille</p>
+      <a class="lnk" href="https://www.google.com/maps/search/?api=1&query=4+rue+du+Lacydon+13002+Marseille" target="_blank" rel="noopener">Itinéraire ›</a>
+    </div>
+    <div class="box reveal">
+      <h3>Horaires</h3>
+      <p>Mercredi au vendredi<br>11h–14h30 · 18h–22h30</p>
+      <p>Week-end, service continu<br>11h–22h30</p>
+    </div>
+    <div class="box box-pink reveal">
+      <h3>À emporter &amp; livraison</h3>
+      <p>Commandez en ligne ou appelez-nous.</p>
+      <a class="btn btn-neon" href="https://www.pizzeriaciaomarcello.fr/online-ordering" target="_blank" rel="noopener">Commander</a>
+      <a class="lnk" href="tel:+33491912269">04 91 91 22 69</a>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p class="ciao" aria-hidden="true">Ciao&nbsp;!</p>
+    <p><a href="https://www.instagram.com/ciaomarcellobyacdg/" target="_blank" rel="noopener">@ciaomarcellobyacdg</a> · ciaomarcellobyacdg@yahoo.com</p>
+    <p class="small">© 2026 Ciao Marcello · Maquette de démonstration · <a href="#">Mentions légales</a></p>
+  </footer>
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>
